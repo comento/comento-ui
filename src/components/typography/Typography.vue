@@ -1,15 +1,3 @@
-<template>
-	<component
-		:is="element"
-		class="c-application c-typography"
-		:class="computedClass"
-		:style="computedStyle"
-		v-on="$listeners"
-	>
-		<slot />
-	</component>
-</template>
-
 <script>
 import { colors } from '@/utils/constants/color.js';
 
@@ -124,6 +112,20 @@ export default {
 		fontWeightClass() {
 			return this.fontWeight && !this.isNumberFontWeight ? `f-${this.fontWeight}` : '';
 		},
+	},
+	// 템플릿의 <slot /> 은 슬롯이 비어도 빈 자식 배열을 만든다. 그러면 v-html 처럼 서버에서 내용을 채운 경우
+	// 하이드레이션이 어긋나 감싼 컴포넌트를 다시 그린다. 슬롯이 없으면 자식을 넘기지 않도록 렌더 함수로 쓴다.
+	render(h) {
+		return h(
+			this.element,
+			{
+				staticClass: 'c-application c-typography',
+				class: this.computedClass,
+				style: this.computedStyle,
+				on: this.$listeners,
+			},
+			this.$slots.default,
+		);
 	},
 };
 </script>
