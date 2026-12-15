@@ -1,3 +1,12 @@
+# [1.11.0](https://github.com/comento/comento-ui/compare/v1.10.1...v1.11.0) (2026-12-15)
+
+
+### Performance Improvements
+
+* 앱에서 나눠 받는 lazy 진입점(core·rest·아이콘) 추가 ([#1198](https://github.com/comento/comento-ui/issues/1198)) ([e88231b](https://github.com/comento/comento-ui/commit/e88231b))
+
+
+
 ## [1.10.1](https://github.com/comento/comento-ui/compare/v1.10.0...v1.10.1) (2025-10-16)
 
 
