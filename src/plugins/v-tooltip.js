@@ -1,10 +1,6 @@
 import Vue from 'vue';
 import VTooltip from 'v-tooltip';
 
-const options = {
-	popover: {
-		defaultTrigger: 'hover',
-	},
-};
+import { V_TOOLTIP_OPTIONS } from './v-tooltip-options';
 
-Vue.use(VTooltip, options);
+Vue.use(VTooltip, V_TOOLTIP_OPTIONS);
