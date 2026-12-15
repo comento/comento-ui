@@ -11,7 +11,7 @@
   "scripts": {
     "serve": "vue-cli-service serve",
     "bundle": "vue-cli-service build --target lib --name comento-ui src/main.js",
-    "bundle:core": "vue-cli-service build --target lib --formats commonjs --name comento-ui-core --no-clean src/core.js",
+    "bundle:core": "COMENTO_UI_NO_POLYFILL=1 vue-cli-service build --target lib --formats commonjs --name comento-ui-core --no-clean src/core.js",
     "build:icons": "node scripts/build-icon-modules.js",
     "generate-index": "node scripts/generate-component-index.js",
     "copy": "yarn copy-color && yarn copy-fonts && yarn copy-mixins && yarn copy-lazy",
