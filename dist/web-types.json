@@ -1,0 +1,4814 @@
+{
+  "framework": "vue",
+  "name": "comento-ui",
+  "version": "1.10.1",
+  "contributions": {
+    "html": {
+      "description-markup": "markdown",
+      "types-syntax": "typescript",
+      "tags": [
+        {
+          "name": "BaseIcon",
+          "description": "",
+          "attributes": [
+            {
+              "name": "name",
+              "required": true,
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "rotate",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "0"
+            },
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            }
+          ],
+          "source": {
+            "module": "./src/components/icon/BaseIcon.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "CoreCardContent",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "overline, title, body, caption",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'body'"
+            },
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/card/coreCard/CoreCardContent.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "CustomPagination",
+          "description": "",
+          "attributes": [
+            {
+              "name": "props",
+              "value": {
+                "kind": "expression",
+                "type": "undefined"
+              }
+            }
+          ],
+          "source": {
+            "module": "./src/components/pagination/CustomPagination.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "Drawer",
+          "description": "",
+          "attributes": [
+            {
+              "name": "direction",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'right'"
+            },
+            {
+              "name": "closeable",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            },
+            {
+              "name": "mask",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            },
+            {
+              "name": "maskClosable",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "paddings",
+              "value": {
+                "kind": "expression",
+                "type": "array"
+              },
+              "default": "null"
+            },
+            {
+              "name": "zIndex",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "function() {\n    return 1000;\n}"
+            },
+            {
+              "name": "maxHeight",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            }
+          ],
+          "events": [
+            {
+              "name": "close"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/drawer/Drawer.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "EmptyIllust",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'other'"
+            }
+          ],
+          "source": {
+            "module": "./src/components/emptyBox/EmptyIllust.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "Modal",
+          "description": "",
+          "attributes": [
+            {
+              "name": "show",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "showCloseButton",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            },
+            {
+              "name": "maxWidth",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "persistent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "maxHeight",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "width",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'auto'"
+            }
+          ],
+          "events": [
+            {
+              "name": "close"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/modal/Modal.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "TextRatingWrapper",
+          "description": "",
+          "attributes": [
+            {
+              "name": "size",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'default'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/rating/TextRatingWrapper.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "UserInformationCaption",
+          "description": "",
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/userInformation/UserInformationCaption.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "UserInformationChipGroup",
+          "description": "",
+          "attributes": [
+            {
+              "name": "size",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/userInformation/UserInformationChipGroup.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "UserInformationCompany",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/userInformation/UserInformationCompany.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "UserInformationName",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'full'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/userInformation/UserInformationName.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-alarm-list",
+          "description": "",
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/list/alarmList/AlarmList.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-alarm-list-item",
+          "description": "",
+          "slots": [
+            {
+              "name": "icon"
+            },
+            {
+              "name": "message"
+            },
+            {
+              "name": "date"
+            }
+          ],
+          "source": {
+            "module": "./src/components/list/alarmList/AlarmListItem.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-alert",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "타입(info, primary, success, accent, image)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'info'"
+            },
+            {
+              "name": "backgroundImage",
+              "description": "image 타입일 때 배경 이미지 url",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'https://cdn.comento.kr/images/banner/webinar-home.jpg'"
+            },
+            {
+              "name": "closable",
+              "description": "닫기 버튼 보여주기",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "closeButtonColor",
+              "description": "닫기 버튼 색상",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'gray400'"
+            }
+          ],
+          "events": [
+            {
+              "name": "close"
+            }
+          ],
+          "slots": [
+            {
+              "name": "icon"
+            },
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/alert/Alert.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-alert-modal",
+          "description": "",
+          "attributes": [
+            {
+              "name": "show",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "buttonColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'gray600'"
+            },
+            {
+              "name": "successMessage",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'확인'"
+            },
+            {
+              "name": "persistent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:show"
+            },
+            {
+              "name": "close"
+            }
+          ],
+          "slots": [
+            {
+              "name": "content"
+            }
+          ],
+          "source": {
+            "module": "./src/components/modal/AlertModal.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-animation-icon",
+          "description": "",
+          "attributes": [
+            {
+              "name": "name",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            }
+          ],
+          "source": {
+            "module": "./src/components/icon/AnimationIcon.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-avatar",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "타입(nickname, profile, logo, image)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'nickname'"
+            },
+            {
+              "name": "size",
+              "description": "xsmall, small, medium, large",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'medium'"
+            },
+            {
+              "name": "text",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "src",
+              "description": "이미지 경로",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            },
+            {
+              "name": "id",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "-1"
+            },
+            {
+              "name": "color",
+              "description": "profile type일 때 색상",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'gray300'"
+            }
+          ],
+          "source": {
+            "module": "./src/components/avatar/Avatar.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-badge",
+          "description": "",
+          "attributes": [
+            {
+              "name": "color",
+              "description": "색상(primary, secondary)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'primary'"
+            },
+            {
+              "name": "size",
+              "description": "크기(medium, small)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'medium'"
+            },
+            {
+              "name": "text",
+              "value": {
+                "kind": "expression",
+                "type": "string|number"
+              },
+              "default": "''"
+            },
+            {
+              "name": "offsetX",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "0"
+            },
+            {
+              "name": "offsetY",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "0"
+            },
+            {
+              "name": "type",
+              "description": "타입(inline, absolute)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'absolute'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/badge/Badge.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-banner",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "타입(full, standard)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'full'"
+            },
+            {
+              "name": "title",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "description",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "alignItems",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'center'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "background"
+            },
+            {
+              "name": "title"
+            },
+            {
+              "name": "description"
+            },
+            {
+              "name": "button"
+            }
+          ],
+          "source": {
+            "module": "./src/components/banner/Banner.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-basic-modal",
+          "description": "",
+          "attributes": [
+            {
+              "name": "show",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "align",
+              "description": "정렬(left, center, right)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'left'"
+            },
+            {
+              "name": "loading",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "successCallback",
+              "value": {
+                "kind": "expression",
+                "type": "func"
+              },
+              "default": "() => {}"
+            },
+            {
+              "name": "successMessage",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'확인'"
+            },
+            {
+              "name": "showCloseButton",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            },
+            {
+              "name": "showActionButton",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "persistent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "scroll",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "buttonColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'primary'"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:show"
+            },
+            {
+              "name": "close"
+            }
+          ],
+          "slots": [
+            {
+              "name": "title"
+            },
+            {
+              "name": "content"
+            },
+            {
+              "name": "secondary-button"
+            }
+          ],
+          "source": {
+            "module": "./src/components/modal/BasicModal.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-bottom-drawer",
+          "description": "",
+          "attributes": [
+            {
+              "name": "showDrawer",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "scroll",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "showActionButton",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "showCloseButton",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "loading",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "successCallback",
+              "value": {
+                "kind": "expression",
+                "type": "func"
+              },
+              "default": "() => {}"
+            },
+            {
+              "name": "successMessage",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'확인'"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "close"
+            }
+          ],
+          "slots": [
+            {
+              "name": "title"
+            },
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/drawer/BottomDrawer.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-box",
+          "description": "",
+          "attributes": [
+            {
+              "name": "hasBorder",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "backgroundColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            },
+            {
+              "name": "borderColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            },
+            {
+              "name": "paddings",
+              "value": {
+                "kind": "expression",
+                "type": "array"
+              },
+              "default": "null"
+            },
+            {
+              "name": "hasShadow",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "element",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'div'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/box/Box.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-button",
+          "description": "",
+          "attributes": [
+            {
+              "name": "size",
+              "description": "크기(small, medium, large, xlarge)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'medium'"
+            },
+            {
+              "name": "color",
+              "description": "색상(primary, light-primary, success, accent, secondary, info)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'primary'"
+            },
+            {
+              "name": "type",
+              "description": "타입(fill, outline, text)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'fill'"
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "loading",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "fixed",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "absolute",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "shadow",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "fabIconName",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'IconWriting2XLargeLine'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "left-icon"
+            },
+            {
+              "name": "default"
+            },
+            {
+              "name": "right-icon"
+            }
+          ],
+          "source": {
+            "module": "./src/components/button/Button.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-button-group",
+          "description": "",
+          "attributes": [
+            {
+              "name": "size",
+              "description": "크기(small, medium, large)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'small'"
+            },
+            {
+              "name": "vertical",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/button/ButtonGroup.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-callout",
+          "description": "",
+          "attributes": [
+            {
+              "name": "color",
+              "description": "색상(info, accent, success, primary)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'info'"
+            },
+            {
+              "name": "size",
+              "description": "크기(xsmall, small, medium)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'small'"
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "closable",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "paddings",
+              "value": {
+                "kind": "expression",
+                "type": "array"
+              },
+              "default": "null"
+            }
+          ],
+          "events": [
+            {
+              "name": "closeCallout"
+            }
+          ],
+          "slots": [
+            {
+              "name": "icon"
+            },
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/callout/Callout.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-checkbox",
+          "description": "",
+          "attributes": [
+            {
+              "name": "value",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "id",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'gray500'"
+            },
+            {
+              "name": "size",
+              "description": "크기(xsmall, small, medium)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'medium'"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:value"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/checkbox/Checkbox.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-chip",
+          "description": "작은 정보를 전달하기 위해 사용",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "타입(fill, outline, clickable-fill, clickable-outline)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'fill'"
+            },
+            {
+              "name": "color",
+              "description": "색상(info, primary, success, accent, secondary)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'info'"
+            },
+            {
+              "name": "size",
+              "description": "크기(small, medium, large, xlarge)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'medium'"
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "paddings",
+              "value": {
+                "kind": "expression",
+                "type": "array"
+              },
+              "default": "null"
+            },
+            {
+              "name": "transparent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "clickable",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "withCloseButton",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              }
+            },
+            {
+              "name": "leftIcon",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "rightIcon",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            }
+          ],
+          "events": [
+            {
+              "name": "clickCloseButton"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/chips/Chip.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-chip-group",
+          "description": "",
+          "attributes": [
+            {
+              "name": "size",
+              "description": "크기(small, medium, large, xlarge)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'medium'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/chips/ChipGroup.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-core-card",
+          "description": "멘토링 카드",
+          "attributes": [
+            {
+              "name": "overlineLeft",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "overlineRight",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "body",
+              "value": {
+                "kind": "expression",
+                "type": "any"
+              }
+            },
+            {
+              "name": "repliesCount",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "0"
+            },
+            {
+              "name": "showRepliesCount",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "2"
+            },
+            {
+              "name": "likeCount",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "0"
+            }
+          ],
+          "slots": [
+            {
+              "name": "chips"
+            },
+            {
+              "name": "replies"
+            }
+          ],
+          "source": {
+            "module": "./src/components/card/coreCard/CoreCard.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-date-picker",
+          "description": "",
+          "attributes": [
+            {
+              "name": "value",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "placeholder",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'날짜를 선택해주세요'"
+            },
+            {
+              "name": "format",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'YYYY.MM.DD'"
+            },
+            {
+              "name": "valueType",
+              "description": "값타입(format, date, timestamp)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'format'"
+            },
+            {
+              "name": "disabledDate",
+              "value": {
+                "kind": "expression",
+                "type": "func"
+              }
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "color",
+              "description": "색상(primary, success, info, accent)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'info'"
+            },
+            {
+              "name": "hint",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            },
+            {
+              "name": "clearable",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            },
+            {
+              "name": "appendToBody",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:value"
+            }
+          ],
+          "source": {
+            "module": "./src/components/dataPicker/DatePicker.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-divider",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "타입(line, dash)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'line'"
+            },
+            {
+              "name": "vertical",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'gray200'"
+            }
+          ],
+          "source": {
+            "module": "./src/components/divider/Divider.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-dropdown",
+          "description": "",
+          "attributes": [
+            {
+              "name": "maxWidth",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'200px'"
+            },
+            {
+              "name": "maxHeight",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'auto'"
+            },
+            {
+              "name": "label",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "vertical",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "showDropdown",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:show-dropdown"
+            }
+          ],
+          "slots": [
+            {
+              "name": "item"
+            },
+            {
+              "name": "list"
+            }
+          ],
+          "source": {
+            "module": "./src/components/dropdown/Dropdown.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-edu-card",
+          "description": "직무부트캠프 카드",
+          "attributes": [
+            {
+              "name": "backgroundImage",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "backgroundColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'white'"
+            },
+            {
+              "name": "category",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "captionLeft",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "captionRight",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "width",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'100%'"
+            },
+            {
+              "name": "imageHeight",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "additionalSubtitle",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "emphasized",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "withSwiper",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "imageLoading",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'eager'"
+            },
+            {
+              "name": "alt",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            }
+          ],
+          "slots": [
+            {
+              "name": "chip"
+            },
+            {
+              "name": "additional-button"
+            },
+            {
+              "name": "title"
+            },
+            {
+              "name": "additional-captions"
+            }
+          ],
+          "source": {
+            "module": "./src/components/card/EduCard.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-empty-box",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "타입(simple, emphasized)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'emphasized'"
+            },
+            {
+              "name": "to",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "target",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'_self'"
+            },
+            {
+              "name": "external",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            }
+          ],
+          "events": [
+            {
+              "name": "click-button"
+            }
+          ],
+          "slots": [
+            {
+              "name": "illust"
+            },
+            {
+              "name": "title"
+            },
+            {
+              "name": "contents"
+            },
+            {
+              "name": "link"
+            }
+          ],
+          "source": {
+            "module": "./src/components/emptyBox/EmptyBox.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-etc-icon",
+          "description": "",
+          "attributes": [
+            {
+              "name": "name",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            }
+          ],
+          "source": {
+            "module": "./src/components/icon/EtcIcon.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-file-button",
+          "description": "",
+          "attributes": [
+            {
+              "name": "text",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'파일 첨부하기'"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "clickFileButton"
+            }
+          ],
+          "source": {
+            "module": "./src/components/button/FileButton.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-file-input-button",
+          "description": "",
+          "attributes": [
+            {
+              "name": "accept",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "multiple",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "buttonText",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'파일 첨부하기'"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "upload-files"
+            }
+          ],
+          "source": {
+            "module": "./src/components/fileInput/FileInputButton.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-file-input-file-item",
+          "description": "",
+          "attributes": [
+            {
+              "name": "file",
+              "required": true,
+              "value": {
+                "kind": "expression",
+                "type": "any"
+              }
+            },
+            {
+              "name": "index",
+              "required": true,
+              "description": "파일 리스트 내부 인덱스",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              }
+            },
+            {
+              "name": "isRemovable",
+              "description": "수정 or 다운로드",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "isLoading",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "isError",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "click-item"
+            },
+            {
+              "name": "download-item"
+            },
+            {
+              "name": "click-item-content"
+            },
+            {
+              "name": "remove-item"
+            }
+          ],
+          "source": {
+            "module": "./src/components/fileInput/FileInputFileItem.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-file-input-link-item",
+          "description": "",
+          "attributes": [
+            {
+              "name": "link",
+              "required": true,
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "index",
+              "required": true,
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              }
+            },
+            {
+              "name": "isRemovable",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "click-item"
+            },
+            {
+              "name": "click-item-content"
+            },
+            {
+              "name": "remove-item"
+            }
+          ],
+          "source": {
+            "module": "./src/components/fileInput/FileInputLinkItem.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-file-input-list",
+          "description": "",
+          "attributes": [
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/fileInput/FileInputList.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-form-group",
+          "description": "",
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/formGroup/FormGroup.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-fullscreen-modal",
+          "description": "",
+          "attributes": [
+            {
+              "name": "direction",
+              "description": "방향(left, right, top, bottom, none)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'left'"
+            },
+            {
+              "name": "show",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "showActionButton",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "loading",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "successCallback",
+              "value": {
+                "kind": "expression",
+                "type": "func"
+              },
+              "default": "() => {}"
+            },
+            {
+              "name": "successMessage",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'확인'"
+            },
+            {
+              "name": "buttonColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'primary'"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:show"
+            },
+            {
+              "name": "close"
+            }
+          ],
+          "slots": [
+            {
+              "name": "title"
+            },
+            {
+              "name": "action"
+            },
+            {
+              "name": "content"
+            }
+          ],
+          "source": {
+            "module": "./src/components/modal/FullscreenModal.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-grid",
+          "description": "[deprecated]",
+          "attributes": [
+            {
+              "name": "fluid",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "gridColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/grid_legacy/Grid.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-header",
+          "description": "",
+          "attributes": [
+            {
+              "name": "activatedMenu",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "-1"
+            },
+            {
+              "name": "hoveredMenu",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "-1"
+            },
+            {
+              "name": "items",
+              "value": {
+                "kind": "expression",
+                "type": "array"
+              },
+              "default": "[]"
+            },
+            {
+              "name": "isTransparent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "logoUrl",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'https://comento.kr'"
+            }
+          ],
+          "events": [
+            {
+              "name": "update-nav"
+            }
+          ],
+          "source": {
+            "module": "./src/components/navigation/header/Header.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-icon",
+          "description": "",
+          "attributes": [
+            {
+              "name": "name",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            }
+          ],
+          "source": {
+            "module": "./src/components/icon/Icon.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-icon-button",
+          "description": "",
+          "attributes": [
+            {
+              "name": "iconName",
+              "required": true,
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "size",
+              "description": "크기(small, medium, large, xlarge)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'medium'"
+            },
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'primary'"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "transparent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "rotate",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "0"
+            },
+            {
+              "name": "type",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'button'"
+            }
+          ],
+          "source": {
+            "module": "./src/components/button/IconButton.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-icon-rating",
+          "description": "",
+          "attributes": [
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'primary'"
+            },
+            {
+              "name": "iconName",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'IconCommentSmallLine'"
+            },
+            {
+              "name": "text",
+              "required": true,
+              "value": {
+                "kind": "expression",
+                "type": "string|number"
+              }
+            },
+            {
+              "name": "size",
+              "description": "크기(small, large)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'small'"
+            }
+          ],
+          "source": {
+            "module": "./src/components/rating/IconRating.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-image-modal",
+          "description": "",
+          "attributes": [
+            {
+              "name": "show",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "align",
+              "description": "정렬(left, center, right)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'center'"
+            },
+            {
+              "name": "persistent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "showActionButton",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            },
+            {
+              "name": "loading",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "buttonColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'primary'"
+            },
+            {
+              "name": "successCallback",
+              "value": {
+                "kind": "expression",
+                "type": "func"
+              },
+              "default": "() => {}"
+            },
+            {
+              "name": "successMessage",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'확인'"
+            },
+            {
+              "name": "imageSrc",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "imageAlt",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            }
+          ],
+          "events": [
+            {
+              "name": "update:show"
+            },
+            {
+              "name": "close"
+            }
+          ],
+          "slots": [
+            {
+              "name": "title"
+            },
+            {
+              "name": "content"
+            }
+          ],
+          "source": {
+            "module": "./src/components/modal/ImageModal.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-input-group",
+          "description": "",
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/input/InputGroup.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-label",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "타입(dataEntry, dataDisplay)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "DATA_ENTRY"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/label/Label.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-link-button",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "타입(display1, headline1~6, body1~2, caption1~2)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'body1'"
+            },
+            {
+              "name": "to",
+              "value": {
+                "kind": "expression",
+                "type": "string|object"
+              },
+              "default": "'javascript:void(0);'"
+            },
+            {
+              "name": "external",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            },
+            {
+              "name": "nuxt",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "target",
+              "description": "열리는 위치(_blank, _self, _parent, _top)\nexternal일 때만 적용됨",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'_self'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/button/LinkButton.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-list",
+          "description": "",
+          "attributes": [
+            {
+              "name": "spacing",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/list/list/List.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-list-item",
+          "description": "",
+          "attributes": [
+            {
+              "name": "size",
+              "description": "크기(small, medium, large)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'medium'"
+            },
+            {
+              "name": "cursor",
+              "description": "커서 모양(pointer, default)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'pointer'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/list/list/ListItem.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-loader",
+          "description": "",
+          "attributes": [
+            {
+              "name": "size",
+              "description": "크기(small, medium, large, xlarge)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'medium'"
+            },
+            {
+              "name": "color",
+              "description": "색상(primary, light-primary, success, accent, secondary, info)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'info'"
+            },
+            {
+              "name": "reversed",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "source": {
+            "module": "./src/components/loader/Loader.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-logo",
+          "description": "",
+          "attributes": [
+            {
+              "name": "name",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'LogoComentoTypoType'"
+            },
+            {
+              "name": "url",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'https://comento.kr'"
+            },
+            {
+              "name": "width",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'105'"
+            },
+            {
+              "name": "height",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'18'"
+            },
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'primary'"
+            }
+          ],
+          "source": {
+            "module": "./src/components/logo/Logo.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-narrow-button",
+          "description": "",
+          "attributes": [
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'gray600'"
+            },
+            {
+              "name": "size",
+              "description": "크기(small, medium, large)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'small'"
+            },
+            {
+              "name": "transparent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "slots": [
+            {
+              "name": "left-icon"
+            },
+            {
+              "name": "default"
+            },
+            {
+              "name": "right-icon"
+            }
+          ],
+          "source": {
+            "module": "./src/components/button/NarrowButton.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-new-col",
+          "description": "",
+          "attributes": [
+            {
+              "name": "colSm",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "-1"
+            },
+            {
+              "name": "offsetSm",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "-1"
+            },
+            {
+              "name": "colLg",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "-1"
+            },
+            {
+              "name": "offsetLg",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "-1"
+            },
+            {
+              "name": "noGutters",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "offsetBetweenItems",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "null"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/grid/NewCol.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-new-grid",
+          "description": "",
+          "attributes": [
+            {
+              "name": "fluid",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "gridColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/grid/NewGrid.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-new-row",
+          "description": "",
+          "attributes": [
+            {
+              "name": "noGutters",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/grid/NewRow.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-overlay",
+          "description": "",
+          "attributes": [
+            {
+              "name": "show",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "type",
+              "description": "타입(dimmer)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'dimmer'"
+            },
+            {
+              "name": "zIndex",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "9999"
+            },
+            {
+              "name": "persistent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "close"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/overlay/Overlay.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-pagination",
+          "description": "",
+          "attributes": [
+            {
+              "name": "page",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "1"
+            },
+            {
+              "name": "records",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "0"
+            },
+            {
+              "name": "perPage",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "10"
+            },
+            {
+              "name": "options",
+              "value": {
+                "kind": "expression",
+                "type": "object"
+              },
+              "default": "null"
+            }
+          ],
+          "events": [
+            {
+              "name": "paginate"
+            }
+          ],
+          "source": {
+            "module": "./src/components/pagination/Pagination.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-permission-modal",
+          "description": "",
+          "attributes": [
+            {
+              "name": "show",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "cancelButtonColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'gray500'"
+            },
+            {
+              "name": "confirmButtonColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'gray500'"
+            },
+            {
+              "name": "successCallback",
+              "value": {
+                "kind": "expression",
+                "type": "func"
+              },
+              "default": "() => {}"
+            },
+            {
+              "name": "successMessage",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'확인'"
+            },
+            {
+              "name": "persistent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:show"
+            },
+            {
+              "name": "close"
+            }
+          ],
+          "slots": [
+            {
+              "name": "title"
+            },
+            {
+              "name": "content"
+            }
+          ],
+          "source": {
+            "module": "./src/components/modal/PermissionModal.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-popover",
+          "description": "",
+          "attributes": [
+            {
+              "name": "placement",
+              "description": "위치(top, top-right, top-left, bottom, bottom-right, bottom-left, right-top, right, right-bottom)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'bottom'"
+            },
+            {
+              "name": "paddingX",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "12"
+            },
+            {
+              "name": "flip",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "popperOptions",
+              "value": {
+                "kind": "expression",
+                "type": "object"
+              },
+              "default": "{\n    modifiers: {\n        flip: {\n            enabled: false,\n        },\n        preventOverflow: {\n            escapeWithReference: true,\n        },\n    },\n}"
+            },
+            {
+              "name": "container",
+              "value": {
+                "kind": "expression",
+                "type": "boolean|string"
+              },
+              "default": "false"
+            },
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'white'"
+            }
+          ],
+          "events": [
+            {
+              "name": "showPopover"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            },
+            {
+              "name": "popover"
+            }
+          ],
+          "source": {
+            "module": "./src/components/popover/Popover.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-promotion-edu-card",
+          "description": "직무부트캠프 프로모션용 카드",
+          "attributes": [
+            {
+              "name": "backgroundImage",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "category",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "scoreAverage",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "0"
+            },
+            {
+              "name": "reviewCount",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "0"
+            },
+            {
+              "name": "applicantCount",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "0"
+            },
+            {
+              "name": "dominantColor",
+              "value": {
+                "kind": "expression",
+                "type": "object"
+              }
+            }
+          ],
+          "slots": [
+            {
+              "name": "additional-button"
+            },
+            {
+              "name": "title"
+            },
+            {
+              "name": "alternative-caption"
+            }
+          ],
+          "source": {
+            "module": "./src/components/card/PromotionEduCard.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-radio-button",
+          "description": "",
+          "attributes": [
+            {
+              "name": "value",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "id",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "name",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "radioColor",
+              "description": "색상(primary, success, secondary, accent)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'primary'"
+            },
+            {
+              "name": "fontColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'gray500'"
+            },
+            {
+              "name": "size",
+              "description": "크기(small, medium)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'medium'"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:value"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/radioButton/RadioButton.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-rating-button",
+          "description": "",
+          "attributes": [
+            {
+              "name": "iconName",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'IconCommentSmallLine'"
+            },
+            {
+              "name": "text",
+              "required": true,
+              "value": {
+                "kind": "expression",
+                "type": "number|string"
+              }
+            },
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'primary'"
+            },
+            {
+              "name": "loading",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "size",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'small'"
+            }
+          ],
+          "source": {
+            "module": "./src/components/button/RatingButton.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-rating-group",
+          "description": "",
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/rating/RatingGroup.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-reply",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'default'"
+            },
+            {
+              "name": "isEditing",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "slots": [
+            {
+              "name": "user-information"
+            },
+            {
+              "name": "value"
+            },
+            {
+              "name": "actions"
+            },
+            {
+              "name": "interactions"
+            }
+          ],
+          "source": {
+            "module": "./src/components/reply/Reply.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-row",
+          "description": "[deprecated]",
+          "attributes": [
+            {
+              "name": "rowGutters",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/grid_legacy/Row.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-search-input",
+          "description": "",
+          "attributes": [
+            {
+              "name": "placeholder",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'내용을 입력해주세요.'"
+            },
+            {
+              "name": "value",
+              "value": {
+                "kind": "expression",
+                "type": "string|number"
+              },
+              "default": "''"
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "showSearchDropdown",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "transparent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:value"
+            },
+            {
+              "name": "autocomplete"
+            },
+            {
+              "name": "search"
+            },
+            {
+              "name": "update:showSearchDropdown"
+            }
+          ],
+          "source": {
+            "module": "./src/components/input/SearchInput.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-search-top-bar",
+          "description": "",
+          "attributes": [
+            {
+              "name": "isTransparent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "keyword",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "placeholder",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "showDropdown",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "isClose",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "click-button"
+            },
+            {
+              "name": "update:showDropdown"
+            },
+            {
+              "name": "update:keyword"
+            },
+            {
+              "name": "search"
+            },
+            {
+              "name": "autocomplete"
+            },
+            {
+              "name": "click-search-input"
+            }
+          ],
+          "source": {
+            "module": "./src/components/navigation/topBar/SearchTopBar.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-select",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "타입(basic, underline)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'basic'"
+            },
+            {
+              "name": "value",
+              "value": {
+                "kind": "expression",
+                "type": "string|number"
+              },
+              "default": "''"
+            },
+            {
+              "name": "options",
+              "required": true,
+              "value": {
+                "kind": "expression",
+                "type": "array"
+              },
+              "default": "[]"
+            },
+            {
+              "name": "placeholder",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'선택하세요'"
+            },
+            {
+              "name": "label",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            },
+            {
+              "name": "vertical",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            },
+            {
+              "name": "maxHeight",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'auto'"
+            },
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "size",
+              "description": "크기(small, medium)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'medium'"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "error",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              }
+            },
+            {
+              "name": "hintMessage",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'메시지는 선택사항입니다'"
+            }
+          ],
+          "events": [
+            {
+              "name": "input"
+            }
+          ],
+          "source": {
+            "module": "./src/components/dropdown/Select.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-side-drawer",
+          "description": "",
+          "attributes": [
+            {
+              "name": "direction",
+              "description": "방향(left, right)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'right'"
+            },
+            {
+              "name": "showDrawer",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "close"
+            }
+          ],
+          "slots": [
+            {
+              "name": "title"
+            },
+            {
+              "name": "right-content"
+            },
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/drawer/SideDrawer.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-style-col",
+          "description": "[deprecated]",
+          "attributes": [
+            {
+              "name": "colSm",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "-1"
+            },
+            {
+              "name": "offsetSm",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "-1"
+            },
+            {
+              "name": "colLg",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "-1"
+            },
+            {
+              "name": "offsetLg",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "-1"
+            },
+            {
+              "name": "colGutters",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "offsetBetweenItems",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "null"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/grid_legacy/StyleCol.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-sub-header",
+          "description": "",
+          "attributes": [
+            {
+              "name": "isAppear",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "isScrollTop",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            },
+            {
+              "name": "items",
+              "value": {
+                "kind": "expression",
+                "type": "array"
+              },
+              "default": "[]"
+            },
+            {
+              "name": "isSearch",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "isTransparent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "isMobileView",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "withAlert",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "change-tab-index"
+            }
+          ],
+          "source": {
+            "module": "./src/components/navigation/subHeader/SubHeader.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-supporting-text",
+          "description": "",
+          "attributes": [
+            {
+              "name": "color",
+              "description": "색상(info, primary, accent)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'info'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/supportingText/SupportingText.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-swiper",
+          "description": "",
+          "attributes": [
+            {
+              "name": "withControls",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "controlsPosition",
+              "description": "화살표 위치(inside, outside, top)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'inside'"
+            },
+            {
+              "name": "controlsColor",
+              "description": "화살표 색상(light, dark, gray)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'light'"
+            },
+            {
+              "name": "controlsCircle",
+              "description": "원형 화살표",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "withIndicator",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "indicatorPosition",
+              "description": "인디케이터 위치(inside, outside)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'inside'"
+            },
+            {
+              "name": "indicatorColor",
+              "description": "인디케이터 색상(light, dark, gray)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'light'"
+            },
+            {
+              "name": "spacing",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "12"
+            },
+            {
+              "name": "centeredSlides",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "slidesPerView",
+              "value": {
+                "kind": "expression",
+                "type": "number|string"
+              },
+              "default": "1"
+            },
+            {
+              "name": "slidesPerGroup",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "1"
+            },
+            {
+              "name": "autoplay",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "autoplayDelay",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "3000"
+            },
+            {
+              "name": "loop",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/swiper/Swiper.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-table",
+          "description": "",
+          "attributes": [
+            {
+              "name": "cursor",
+              "description": "커서 모양(pointer, default)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'default'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "head"
+            },
+            {
+              "name": "body"
+            },
+            {
+              "name": "empty"
+            }
+          ],
+          "source": {
+            "module": "./src/components/table/Table.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-tabs",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "타입(basic, swiper)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'basic'"
+            },
+            {
+              "name": "direction",
+              "description": "방향(horizontal, vertical)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'horizontal'"
+            },
+            {
+              "name": "tabIndex",
+              "required": true,
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "0"
+            },
+            {
+              "name": "transparent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "withHeader",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "swiperInit"
+            },
+            {
+              "name": "swiperReachBeginning"
+            },
+            {
+              "name": "swiperReachEnd"
+            },
+            {
+              "name": "changeTabIndex"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/tabs/Tabs.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-telling-avatar-quote",
+          "description": "",
+          "attributes": [
+            {
+              "name": "avatarImage",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "avatarName",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            }
+          ],
+          "slots": [
+            {
+              "name": "title"
+            },
+            {
+              "name": "content"
+            },
+            {
+              "name": "icon"
+            }
+          ],
+          "source": {
+            "module": "./src/components/tellingAvatarQuote/TellingAvatarQuote.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-text-field",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "타입(text, number, password, email, tel, url)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'text'"
+            },
+            {
+              "name": "value",
+              "value": {
+                "kind": "expression",
+                "type": "string|number"
+              },
+              "default": "''"
+            },
+            {
+              "name": "placeholder",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'내용을 입력하세요.'"
+            },
+            {
+              "name": "label",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "outline",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "active",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "align",
+              "description": "정렬(left, center, right)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'left'"
+            },
+            {
+              "name": "readonly",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "hint",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "persistentHint",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "autocomplete",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "id",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "error",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:value"
+            }
+          ],
+          "slots": [
+            {
+              "name": "append"
+            }
+          ],
+          "source": {
+            "module": "./src/components/input/TextField.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-text-rating",
+          "description": "",
+          "attributes": [
+            {
+              "name": "size",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'default'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "text-left"
+            },
+            {
+              "name": "text-right"
+            }
+          ],
+          "source": {
+            "module": "./src/components/rating/TextRating.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-textarea",
+          "description": "",
+          "attributes": [
+            {
+              "name": "placeholder",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'내용을 입력해주세요.'"
+            },
+            {
+              "name": "type",
+              "description": "타입(basic, outline, reply)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'basic'"
+            },
+            {
+              "name": "maxHeight",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'auto'"
+            },
+            {
+              "name": "minHeight",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            },
+            {
+              "name": "readOnly",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "value",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              }
+            },
+            {
+              "name": "error",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              }
+            },
+            {
+              "name": "hintMessage",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'메시지는 선택사항입니다'"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:value"
+            },
+            {
+              "name": "input"
+            },
+            {
+              "name": "submit"
+            }
+          ],
+          "source": {
+            "module": "./src/components/textarea/Textarea.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-toast",
+          "description": "",
+          "attributes": [
+            {
+              "name": "show",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "message",
+              "required": true,
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'info'"
+            },
+            {
+              "name": "timeout",
+              "value": {
+                "kind": "expression",
+                "type": "number"
+              },
+              "default": "3000"
+            },
+            {
+              "name": "position",
+              "description": "위치(top, bottom)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'bottom'"
+            },
+            {
+              "name": "icon",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:show"
+            }
+          ],
+          "slots": [
+            {
+              "name": "icon"
+            },
+            {
+              "name": "button"
+            }
+          ],
+          "source": {
+            "module": "./src/components/toast/Toast.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-tooltip",
+          "description": "",
+          "attributes": [
+            {
+              "name": "placement",
+              "description": "위치(top, top-right, top-left, bottom, bottom-right, bottom-left, right-top, right, right-bottom, left-top, left, left-bottom)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'bottom'"
+            },
+            {
+              "name": "flip",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "popperOptions",
+              "value": {
+                "kind": "expression",
+                "type": "object"
+              },
+              "default": "{\n    modifiers: {\n        flip: {\n            enabled: false,\n        },\n        preventOverflow: {\n            escapeWithReference: true,\n        },\n    },\n}"
+            },
+            {
+              "name": "container",
+              "value": {
+                "kind": "expression",
+                "type": "boolean|string"
+              },
+              "default": "false"
+            },
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'white'"
+            }
+          ],
+          "events": [
+            {
+              "name": "showTooltip"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            },
+            {
+              "name": "popover"
+            }
+          ],
+          "source": {
+            "module": "./src/components/tooltip/Tooltip.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-top-bar",
+          "description": "",
+          "attributes": [
+            {
+              "name": "isTransparent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "type",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'default'"
+            },
+            {
+              "name": "title",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "''"
+            },
+            {
+              "name": "withAlert",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "logoUrl",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'https://comento.kr'"
+            }
+          ],
+          "events": [
+            {
+              "name": "click-backward"
+            }
+          ],
+          "slots": [
+            {
+              "name": "actions"
+            }
+          ],
+          "source": {
+            "module": "./src/components/navigation/topBar/TopBar.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-typography",
+          "description": "",
+          "attributes": [
+            {
+              "name": "element",
+              "description": "태그(h1~6, span, div, p, u, strong, dt, dd, em)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'div'"
+            },
+            {
+              "name": "align",
+              "description": "정렬(left, center, right)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            },
+            {
+              "name": "color",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            },
+            {
+              "name": "fontWeight",
+              "description": "굵기(300~600, light, regular, medium, semi-bold)",
+              "value": {
+                "kind": "expression",
+                "type": "number|string"
+              },
+              "default": "null"
+            },
+            {
+              "name": "type",
+              "description": "타입(display1, headline1~6, body1~2, caption1~2)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "null"
+            }
+          ],
+          "slots": [
+            {
+              "name": "default"
+            }
+          ],
+          "source": {
+            "module": "./src/components/typography/Typography.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-user-information",
+          "description": "",
+          "attributes": [
+            {
+              "name": "type",
+              "description": "타입(simple, normal, full)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'normal'"
+            }
+          ],
+          "slots": [
+            {
+              "name": "avatar"
+            },
+            {
+              "name": "name"
+            },
+            {
+              "name": "user-info"
+            },
+            {
+              "name": "other"
+            }
+          ],
+          "source": {
+            "module": "./src/components/userInformation/UserInformation.vue",
+            "symbol": "default"
+          }
+        },
+        {
+          "name": "c-with-form-modal",
+          "description": "",
+          "attributes": [
+            {
+              "name": "show",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "align",
+              "description": "정렬(left, center, right)",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'center'"
+            },
+            {
+              "name": "showActionButton",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "disabled",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "loading",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "successCallback",
+              "value": {
+                "kind": "expression",
+                "type": "func"
+              },
+              "default": "() => {}"
+            },
+            {
+              "name": "successMessage",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'확인'"
+            },
+            {
+              "name": "showCloseButton",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "true"
+            },
+            {
+              "name": "persistent",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "full",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "scroll",
+              "value": {
+                "kind": "expression",
+                "type": "boolean"
+              },
+              "default": "false"
+            },
+            {
+              "name": "buttonColor",
+              "value": {
+                "kind": "expression",
+                "type": "string"
+              },
+              "default": "'primary'"
+            }
+          ],
+          "events": [
+            {
+              "name": "update:show"
+            },
+            {
+              "name": "close"
+            }
+          ],
+          "slots": [
+            {
+              "name": "title"
+            },
+            {
+              "name": "content"
+            }
+          ],
+          "source": {
+            "module": "./src/components/modal/WithFormModal.vue",
+            "symbol": "default"
+          }
+        }
+      ]
+    }
+  }
+}
