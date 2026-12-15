@@ -2,7 +2,7 @@
 	<!--컴포넌트 전환시 캐싱 가능 keep-alive-->
 	<keep-alive>
 		<component
-			:is="name"
+			:is="iconComponent"
 			ref="icon"
 			class="c-application c-icon"
 			:class="classes"
@@ -41,6 +41,10 @@ export default {
 		},
 	},
 	computed: {
+		// 기본은 이름으로 로컬 components 에서 찾는다. Icon 은 아이콘 등록부에서 찾도록 덮어쓴다
+		iconComponent() {
+			return this.name;
+		},
 		computedRotate() {
 			return this.rotate !== 0 ? { transform: `rotate(${this.rotate}deg)` } : null;
 		},

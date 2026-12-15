@@ -1,6 +1,6 @@
 <template>
 	<div class="c-application c-date-picker" :class="computedColor">
-		<date-picker
+		<cui-vendor-date-picker
 			:ref="`c-date-picker-${uid}`"
 			v-model="sync_value"
 			prefix-class="c"
@@ -25,8 +25,7 @@
 
 <script>
 // https://github.com/mengxiong10/vue2-datepicker#props
-import DatePicker from 'vue2-datepicker';
-import 'vue2-datepicker/locale/ko';
+// vue2-datepicker 는 전역 CuiVendorDatePicker 로 등록해 쓴다(src/vendors.js, dist/lazy.js). 앱에서는 필요할 때 받는다
 import customValidator from '@/utils/custom-validator.js';
 import uniqueId from '@/utils/unique-id.js';
 import SupportingText from '@/components/supportingText/SupportingText.vue';
@@ -147,7 +146,6 @@ export default {
 	},
 	components: {
 		SupportingText,
-		'date-picker': DatePicker,
 	},
 };
 </script>
