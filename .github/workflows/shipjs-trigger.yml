@@ -8,23 +8,51 @@ jobs:
     name: Release
     runs-on: ubuntu-latest
     if: github.event.pull_request.merged == true && startsWith(github.head_ref, 'releases/v')
+    permissions:
+      # 태그·GitHub 릴리스 생성
+      contents: write
+      # npm Trusted Publishing(OIDC) — 저장된 npm 토큰 없이 이 워크플로만 배포할 수 있다
+      id-token: write
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
           ref: master
-      - uses: actions/setup-node@v2
+      # shipjs prepare 가 만든 릴리스 커밋(chore: release vX.Y.Z)일 때만 배포한다(기존 shipjs trigger 와 같은 조건)
+      - name: Check release commit
+        id: release
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          MESSAGE=$(git log -1 --format=%s)
+          case "$MESSAGE" in
+            "chore: release v$VERSION"*) echo "version=$VERSION" >> "$GITHUB_OUTPUT" ;;
+            *) echo "릴리스 커밋이 아니라 배포를 건너뜁니다: $MESSAGE"; echo "skip=true" >> "$GITHUB_OUTPUT" ;;
+          esac
+      # 빌드는 webpack 4 라 Node 16 에서 한다
+      - uses: actions/setup-node@v4
+        if: steps.release.outputs.skip != 'true'
         with:
-          registry-url: "https://registry.npmjs.org"
           node-version: '16.15.0'
-      - run: |
-          if [ -f "yarn.lock" ]; then
-            yarn install
-          else
-            npm install
-          fi
-      - run: npx shipjs trigger
+      - if: steps.release.outputs.skip != 'true'
+        run: yarn install && yarn build
+      # Trusted Publishing 은 npm 11.5.1 이상이 필요해 배포만 Node 22 에서 한다
+      - uses: actions/setup-node@v4
+        if: steps.release.outputs.skip != 'true'
+        with:
+          node-version: '22'
+      - name: Publish to npm
+        if: steps.release.outputs.skip != 'true'
+        run: |
+          npm install -g npm@^11.5.1
+          npm publish --tag latest
+      - name: Tag and GitHub release
+        if: steps.release.outputs.skip != 'true'
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NPM_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}
-          SLACK_INCOMING_HOOK: ${{ secrets.SLACK_INCOMING_HOOK }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          git tag "v$VERSION"
+          git push origin "v$VERSION"
+          # CHANGELOG.md 맨 위(이번 버전) 항목을 릴리스 노트로 쓴다
+          awk 'NR > 1 && /^#+ \[?[0-9]+\.[0-9]+\.[0-9]+/ { exit } { print }' CHANGELOG.md > /tmp/release-notes.md
+          gh release create "v$VERSION" --title "v$VERSION" --notes-file /tmp/release-notes.md
